@@ -20,6 +20,8 @@
 cp .env.example .env
 #    edit .env: DB_ROOT_PASSWORD, DB_PASSWORD (use long random values)
 #    FRONTEND_ORIGIN must equal the URL you open in the browser (default http://localhost:8080)
+#    If port 8080 is already taken (some Docker Desktop installs use it), set
+#    FRONTEND_PORT=8090 and FRONTEND_ORIGIN=http://localhost:8090 in .env
 
 # 2. Build and start all services
 docker compose up -d --build
@@ -124,8 +126,10 @@ Executed in this environment (Node 24, npm 11):
 | `frontend`: `tsc --noEmit` | ✅ pass |
 | `frontend`: `npm run build` (Vite production build) | ✅ pass |
 | `docker compose config` validation | ✅ pass |
+| `docker compose up -d --build` (all 4 services healthy, migrations applied to MariaDB 11.4) | ✅ pass |
+| API + browser checks: login/logout, RBAC (403 for wrong role), borrow request → approve → handover → return request → confirm return, late-fee preview, staff dashboard and history filters, Thai/English UI, light/dark theme | ✅ pass |
 
-**Not executed in this session:** `docker compose up`, migrations against MariaDB, and end-to-end API/DB/browser tests. The Docker daemon was not running (`Docker Desktop Linux engine` pipe not found) and no local MariaDB is installed. Run the manual checklist below after `docker compose up -d --build` to complete verification:
+The checklist below lists deeper checks (lockout, concurrency, uploads, persistence) you can run on your own machine after `docker compose up -d --build`:
 
 ### Manual verification checklist (after startup)
 
