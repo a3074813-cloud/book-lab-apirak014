@@ -1,0 +1,38 @@
+{
+  "user": {
+    "title": "Contact Staff",
+    "subtitle": "Send a message to the library staff. You can attach images and videos.",
+    "emptyTitle": "Start the conversation",
+    "emptyText": "Ask about a book, a borrowing request or your account. Staff will reply here.",
+    "placeholder": "Write a message…",
+    "send": "Send",
+    "sending": "Sending…",
+    "attach": "Attach image or video",
+    "attachmentHint": "Images up to 5 MB each, videos up to 25 MB each, up to 4 files.",
+    "you": "You"
+  },
+  "staff": {
+    "title": "Member Chat",
+    "subtitle": "Conversations with library members.",
+    "conversations": "Conversations",
+    "members": "Members",
+    "searchConversations": "Search conversations…",
+    "searchMembers": "Search members…",
+    "noConversations": "No conversations yet.",
+    "noMembers": "No members found.",
+    "noMessages": "No messages in this conversation yet.",
+    "backToList": "Back to conversations",
+    "selectConversation": "Select a conversation or start a new one with a member.",
+    "unread": "{{count}} unread",
+    "attachmentOnly": "Attachment"
+  },
+  "message": {
+    "sent": "Sent",
+    "read": "Read",
+    "staffBadge": "Staff"
+  },
+  "upload": {
+    "remove": "Remove file",
+    "tooMany": "You can attach up to 4 files."
+  }
+}

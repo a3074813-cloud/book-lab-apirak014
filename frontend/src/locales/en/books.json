@@ -1,0 +1,45 @@
+{
+  "title": "Books",
+  "subtitle": "Search by title, author or ISBN. Browse the shelves by Dewey category.",
+  "searchPlaceholder": "Search by title, author or ISBN…",
+  "searchLabel": "Search books",
+  "sortLabel": "Sort",
+  "sort": {
+    "newest": "Newest first",
+    "title_asc": "Title A–Z",
+    "title_desc": "Title Z–A",
+    "author_asc": "Author A–Z"
+  },
+  "allCategories": "All categories",
+  "browseAll": "View all",
+  "railEmpty": "No books in this category yet.",
+  "noResultsTitle": "No books found",
+  "noResultsText": "Try a different keyword, ISBN or category.",
+  "favorite": {
+    "add": "Add to favorites",
+    "remove": "Remove from favorites",
+    "added": "Added to favorites",
+    "removed": "Removed from favorites"
+  },
+  "detail": {
+    "back": "Back to books",
+    "byAuthor": "by {{author}}",
+    "isbn": "ISBN",
+    "category": "Category",
+    "publisher": "Publisher",
+    "year": "Published",
+    "price": "Price",
+    "description": "About this book",
+    "noDescription": "No description has been added for this book.",
+    "totalCopies": "Total copies",
+    "availableCopies": "Available now",
+    "status": "Availability",
+    "favoriteAdd": "Add to favorites",
+    "favoriteRemove": "In favorites",
+    "borrow": "Borrow this book",
+    "loginToBorrow": "Log in to borrow",
+    "unavailableHint": "No copies are free to borrow right now. Please check again later.",
+    "priceNote": "If the book is damaged or lost, you pay the price shown at the time of borrowing.",
+    "copies": "copies"
+  }
+}
